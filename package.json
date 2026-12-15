@@ -1,7 +1,7 @@
 {
   "name": "passats",
   "version": "1.0.0",
-  "description": "ATS CV Review \u2014 instant resume scoring",
+  "description": "ATS CV Review — instant resume scoring",
   "main": "server.js",
   "engines": {
     "node": "22.x"
@@ -31,7 +31,7 @@
     "test:node": "node --test test/unit.test.js test/e2e.test.js test/payment.test.js test/contract.test.js test/eval.test.js test/quality-benchmark.test.js test/domain.test.js test/injection.test.js test/hidden-text.test.js test/alerts.test.js test/contact.test.js test/launches.test.js test/parse-preview.test.js test/devmode.test.js"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.133.0",
+    "@anthropic-ai/sdk": "^1.21.0",
     "@napi-rs/canvas": "1.2.1",
     "@upstash/redis": "^1.41.1",
     "@vercel/analytics": "^2.0.1",
@@ -44,7 +44,7 @@
     "multer": "^2.5.0",
     "pdf-parse": "^2.4.5",
     "pdfjs-dist": "5.4.296",
-    "posthog-node": "^5.55.1",
+    "posthog-node": "^6.10.0",
     "stripe": "^23.3.0"
   },
   "devDependencies": {

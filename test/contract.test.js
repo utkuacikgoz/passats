@@ -337,7 +337,7 @@ describe('deployment configuration', () => {
   });
 
   it('pins a Node version every dependency accepts', () => {
-    // posthog-node declares ^20.20.0 || >=22.22.0. Anything below that floor
+    // posthog-node v6 declares >=22.22.0. Anything below that floor
     // installs with an EBADENGINE warning and is unsupported by the vendor.
     const [major, minor] = read('.nvmrc').trim().split('.').map(Number);
     assert.ok(major > 22 || (major === 22 && minor >= 22), '.nvmrc is below the posthog-node floor of 22.22.0');
