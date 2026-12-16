@@ -510,6 +510,29 @@
     .sample-grid { grid-template-columns: 1fr; }
   }
 
+  /* ── TRY FREE ── */
+  .try-free {
+    max-width: 680px; margin: 0 auto; padding: 0 40px 72px;
+    text-align: center;
+  }
+  .try-free-inner {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 40px 32px;
+  }
+  .try-free h2 { font-size: 1.35rem; margin: 0 0 10px; }
+  .try-free p { color: var(--muted); margin: 0 0 22px; font-size: 0.95rem; line-height: 1.55; }
+  .try-free-link {
+    display: inline-block; padding: 14px 32px;
+    font-family: inherit; font-size: 0.95rem; font-weight: 600;
+    color: var(--ink); background: none;
+    border: 2px solid var(--border); border-radius: 12px;
+    text-decoration: none; transition: border-color .15s, background .15s;
+  }
+  .try-free-link:hover { border-color: var(--accent); background: rgba(185,62,36,0.06); }
+  @media (max-width: 860px) {
+    .try-free { padding: 0 20px 52px; }
+  }
+
   /* ── HIDDEN TEXT ──────────────────────────────────────────────────────────
      lib/hidden-text.js was the most unusual thing this product does and the
      page never mentioned it. Every claim here is what the scanner actually
@@ -1306,6 +1329,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <p class="sample-foot">Apply all three and this resume moves from 63 toward 83. <a href="/about">How the score is calculated</a>.</p>
+  </section>
+
+  <!-- Try free -->
+  <section class="try-free">
+    <div class="try-free-inner">
+      <h2>See what an ATS actually reads from your resume</h2>
+      <p>Upload your file and see the raw text a parser extracts. No signup, no email, nothing stored. If the output surprises you, you&rsquo;ll know why the score matters.</p>
+      <a href="/ats-parse-preview" class="try-free-link">Try the Free Preview &rarr;</a>
+    </div>
   </section>
 
   <!-- Hidden text -->
