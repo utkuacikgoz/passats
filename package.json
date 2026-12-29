@@ -43,7 +43,7 @@
     "mammoth": "^1.13.1",
     "multer": "^2.5.0",
     "pdf-parse": "^2.4.5",
-    "pdfjs-dist": "5.4.296",
+    "pdfjs-dist": "6.5.438",
     "posthog-node": "^6.13.5",
     "stripe": "^23.4.0"
   },
