@@ -15,8 +15,8 @@ jobs:
     # hung once already; a hang should fail fast, not burn a runner all day.
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           # Single source of truth, shared with local dev via nvm. Do not inline
           # a version here: CI must run what the repo declares.
@@ -56,13 +56,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0   # scan full history, not just the tip
       - name: Install gitleaks
         run: |
           VERSION=8.24.3
+          SHA256=9991e0b2903da4c8f6122b5c3186448b927a5da4deef1fe45271c3793f4ee29c
           curl -sSL "https://github.com/gitleaks/gitleaks/releases/download/v${VERSION}/gitleaks_${VERSION}_linux_x64.tar.gz" -o gl.tgz
+          echo "${SHA256}  gl.tgz" | sha256sum -c -
           tar -xzf gl.tgz gitleaks
           sudo install gitleaks /usr/local/bin/gitleaks
       - name: Scan (repo + history)
