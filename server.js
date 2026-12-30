@@ -845,7 +845,6 @@ app.post('/api/checkout', async (req, res) => {
     const anonymousId = ANONYMOUS_ID.test(String(req.body?.anonymousId || '')) ? req.body.anonymousId : null;
     capturePosthog('checkout_initiated', {
       requestId: req.requestId,
-      stripe_session_id: session.id,
       anonymous_id: anonymousId,
     }, analyticsId(session.id));
     await flushPosthog();
@@ -893,7 +892,6 @@ async function handleWebhook(req, res) {
       metadata: { passats_token: token }
     }).catch(() => {});
     capturePosthog('payment_completed', {
-      stripe_session_id: checkoutSession.id,
       amount_total: checkoutSession.amount_total,
       currency: checkoutSession.currency,
     }, analyticsId(checkoutSession.id));
